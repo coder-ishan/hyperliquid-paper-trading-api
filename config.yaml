@@ -1,0 +1,68 @@
+server:
+  host: "0.0.0.0"
+  port: 8080
+
+hyperliquid:
+  mainnet_rest: "https://api.hyperliquid.xyz"
+  mainnet_wss: "wss://api.hyperliquid.xyz/ws"
+  testnet_rest: "https://api.hyperliquid-testnet.xyz"
+  testnet_wss: "wss://api.hyperliquid-testnet.xyz/ws"
+  use_testnet: false
+
+# ── WSS Real-Time Subscriptions ──────────────────────────────────
+wss:
+  reconnect_delay_secs: 2
+  subscribe_all_mids: true
+  subscribe_asset_ctx: true
+  subscribe_l2_book: true
+  subscribe_trades: true
+  subscribe_candles: true
+  candle_intervals:
+    - "1m"
+    - "3m"
+    - "5m"
+    - "15m"
+    - "1h"
+    - "4h"
+    - "1d"
+    - "1M"
+
+# ── REST Polling Intervals ───────────────────────────────────────
+polling:
+  meta_secs: 900
+  spot_meta_secs: 900
+  perp_dexs_secs: 900
+  perp_categories_secs: 3600
+  meta_and_asset_ctxs_secs: 30
+  spot_meta_and_asset_ctxs_secs: 30
+  predicted_fundings_secs: 300
+  max_market_order_ntls_secs: 300
+  perps_at_oi_cap_secs: 60
+  perp_deploy_auction_secs: 60
+  spot_pair_auction_secs: 60
+  perp_dex_status_secs: 300
+  perp_dex_limits_secs: 300
+  funding_history_secs: 600
+
+# ── Coins for WSS Subscriptions ──────────────────────────────────
+coins:
+  - BTC
+  - ETH
+  - SOL
+  - XRP
+  - BNB
+  - DOGE
+  - ADA
+  - AVAX
+  - LINK
+  - SUI
+  - HYPE
+  - ARB
+  - OP
+  - NEAR
+  - TON
+  - TRUMP
+  - FARTCOIN
+  - kPEPE
+  - WIF
+  - ONDO
